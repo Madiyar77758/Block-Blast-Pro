@@ -1,0 +1,17 @@
+{
+  "short_name": "BlockBlast",
+  "name": "Block Blast Pro",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#1a1a2e",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#1a1a2e"
+}
